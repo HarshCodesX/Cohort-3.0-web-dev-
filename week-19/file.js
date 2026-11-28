@@ -10,6 +10,7 @@ async function fetchTop100() {
 
         const db = client.db("your_database_name");
         const collection = db.collection("your_collection_name");
+        // const collection = db.collection("your_collection_name");
 
         const docs = await collection
             .find({})
