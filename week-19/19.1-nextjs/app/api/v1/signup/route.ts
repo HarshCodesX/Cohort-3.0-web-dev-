@@ -10,7 +10,7 @@ export async function POST(req: NextRequest) {
             password: data.password
         }
     });
-
+    // return a json to the client with a message that the user has been signed up
     return NextResponse.json({
         message: "you have been signed up"
     });
